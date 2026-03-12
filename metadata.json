@@ -1,0 +1,5 @@
+{
+  "name": "Ultra Archive Manager Web",
+  "description": "A powerful web-based archive manager for compressing and decompressing ZIP, TAR, and GZ files with a modern dark interface.",
+  "requestFramePermissions": []
+}
